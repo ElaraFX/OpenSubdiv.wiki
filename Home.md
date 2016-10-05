@@ -1,0 +1,24 @@
+## How to build OpenSubdiv (CPU only) on Windows
+
+- Open CMake to generate MSVC solution
+- In CMAKE_CXX_FLAGS_RELEASE and CMAKE_C_FLAGS_RELEASE, replace all /MD with /MT
+- In CMAKE_CXX_FLAGS_DEBUG and CMAKE_C_FLAGS_DEBUG, replace all /MDd with /MTd
+
+Name|Value
+---|---
+NO_CLEW|ON
+NO_CUDA|ON
+NO_DOC|ON
+NO_DX|ON
+NO_EXAMPLES|ON
+NO_GLTESTS|ON
+NO_LIB|OFF
+NO_MAYA|ON
+NO_OMP|ON
+NO_OPENCL|ON
+NO_OPENGL|ON
+NO_PTEX|ON
+NO_REGRESSION|ON
+NO_TBB|ON
+NO_TESTS|ON
+NO_TUTORIALS|ON
